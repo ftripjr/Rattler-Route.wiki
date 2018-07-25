@@ -13,17 +13,17 @@ A user opens this app when they want to know where the FAMU Venom buses are. Aft
 
 Data - 
 * Users
-- Favorite Stop
-- Location
-
+  * Favorite Stop
+  * Location
 * Bus
-- Location
-​
+  * Location
 * Route
-- Stops
-- Bus
+  * Stops
+  * Bus
 
 *Alert
+  * Time
+  * Location
 
 ## Views
 [What custom views do we need to create? Include pictures of your prototypes/sketches!]
