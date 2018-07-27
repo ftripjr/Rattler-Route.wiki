@@ -20,7 +20,6 @@ Data -
 * Route
   * Stops
   * Bus
-
 *Alert
   * Time
   * Location
